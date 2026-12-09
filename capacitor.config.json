@@ -1,0 +1,8 @@
+{
+  "appId": "com.crimsoncity.game",
+  "appName": "Crimson City",
+  "webDir": "dist",
+  "backgroundColor": "#000000",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
